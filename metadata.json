@@ -1,0 +1,6 @@
+{
+  "name": "ResolveIt – Customer Complaint and Support System",
+  "description": "A modern customer complaint and support ticket management system with user and admin portals, real-time status tracking, notifications, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
